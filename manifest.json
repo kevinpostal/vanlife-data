@@ -1,0 +1,324 @@
+{
+ "schema": 1,
+ "built_at": "2026-12-12T12:32:38Z",
+ "shards": {
+  "AK": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-AK.sqlite.gz",
+   "bytes": 5438694,
+   "sha256": "e8fd51b245b73ee70541b76e11ee9e369d267c865a8c163cffca04a74326028c",
+   "count": 26373
+  },
+  "AL": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-AL.sqlite.gz",
+   "bytes": 3963010,
+   "sha256": "edef1954dbab35d7edec259ec69157f13f2dc0040c7d0cd0c19229f71f1c7076",
+   "count": 28433
+  },
+  "AR": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-AR.sqlite.gz",
+   "bytes": 3113915,
+   "sha256": "eae66e90484972ccc247fbd6bf5a269a4fb131118774439b51ef0b1cccf0722a",
+   "count": 20582
+  },
+  "AZ": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-AZ.sqlite.gz",
+   "bytes": 7170418,
+   "sha256": "dfec05c397667efc1066f5c579612a8373152949faf43387254059b934cae7d9",
+   "count": 45176
+  },
+  "CA": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-CA.sqlite.gz",
+   "bytes": 27864234,
+   "sha256": "e2d974809f1923619a039d5aa2bfbc107508041366d6343955cac0d48582ac53",
+   "count": 199999
+  },
+  "CO": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-CO.sqlite.gz",
+   "bytes": 9806748,
+   "sha256": "24db506322b5a3576eb7b0222d896f6991420660836862c3e98d765e518b07a6",
+   "count": 57446
+  },
+  "CT": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-CT.sqlite.gz",
+   "bytes": 2460580,
+   "sha256": "e9f442930ffe0b87853ec61f320c0c996d2cfb8465a232bac4a820273fd434d7",
+   "count": 20003
+  },
+  "DC": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-DC.sqlite.gz",
+   "bytes": 797012,
+   "sha256": "dbaf4d277737b1b5daf0033a8ec02669b14c300769377a04cf5c5d2be0acead5",
+   "count": 5312
+  },
+  "DE": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-DE.sqlite.gz",
+   "bytes": 679273,
+   "sha256": "44472a65f415653b7b14418bce565714267406f5611c322bc37cd30ab3b05d53",
+   "count": 4813
+  },
+  "FL": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-FL.sqlite.gz",
+   "bytes": 12034984,
+   "sha256": "59acf7084c7d98b48f9f7a48e2b877ca2f8b5e8c98deaf6936a030b428bf07ae",
+   "count": 91008
+  },
+  "GA": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-GA.sqlite.gz",
+   "bytes": 7353825,
+   "sha256": "9e64d47b81a1f3ae7ed9bf2937d047da3cc5bbad01b7b2d2d25898d66a90fea9",
+   "count": 55019
+  },
+  "HI": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-HI.sqlite.gz",
+   "bytes": 1020683,
+   "sha256": "440d113bbcffaf66849f3d21b428d18d2d3e338899f334d844e3b5713da54c13",
+   "count": 8106
+  },
+  "IA": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-IA.sqlite.gz",
+   "bytes": 3483556,
+   "sha256": "4d2b1eefa5e3f6a2c0b7237388d6cfee5938e0e65473cdf3c630b966307c4e8d",
+   "count": 24026
+  },
+  "ID": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-ID.sqlite.gz",
+   "bytes": 5250338,
+   "sha256": "0de088f06c9a6635962393a560f30b8e839eba66aa3b19e8f26057c0ace5c71f",
+   "count": 26249
+  },
+  "IL": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-IL.sqlite.gz",
+   "bytes": 8281417,
+   "sha256": "2e7762d62acebbb947cb8d2221f67022270bbdf1dfccf8b381bbf6f71dc6ec5c",
+   "count": 63221
+  },
+  "IN": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-IN.sqlite.gz",
+   "bytes": 4841780,
+   "sha256": "527950078bf6e87b6db3f41add19822390c8043b065d347ce4f3d438b9bec4eb",
+   "count": 36461
+  },
+  "KS": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-KS.sqlite.gz",
+   "bytes": 3061573,
+   "sha256": "6f14a2d475a94cbf35208c3cda954581a4dffd4bcfe3d4f043325e772a29a810",
+   "count": 19713
+  },
+  "KY": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-KY.sqlite.gz",
+   "bytes": 3675565,
+   "sha256": "2ad98ce6828e38a699d4d79a7da913727642de030171846217badd8cc89dc857",
+   "count": 25836
+  },
+  "LA": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-LA.sqlite.gz",
+   "bytes": 2994843,
+   "sha256": "9cb4f0719a11c077e7d7e6e11fbca1cf8b86b53bc5902ab9f003313687ee76d5",
+   "count": 22420
+  },
+  "MA": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-MA.sqlite.gz",
+   "bytes": 5422971,
+   "sha256": "5fceb7324d5ba152343c64ee2458020fac5372b4bf223cad42de1f7e883b4a30",
+   "count": 42268
+  },
+  "MD": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-MD.sqlite.gz",
+   "bytes": 4300938,
+   "sha256": "0f0cd25b3eb272e5adcdbf7435938abf4a6736c86fb6a40d670d7009bf2c3070",
+   "count": 32117
+  },
+  "ME": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-ME.sqlite.gz",
+   "bytes": 2948408,
+   "sha256": "e277dfa7f999d950ecb71b062acbd8466df0d2e9d9a34eac5248dde22e79bc3a",
+   "count": 17776
+  },
+  "MI": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-MI.sqlite.gz",
+   "bytes": 10171567,
+   "sha256": "a33263d9ec8b9b0d3653c7978fd21f1f33ae414c6d8f839df9739fd2a12df8b3",
+   "count": 71608
+  },
+  "MN": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-MN.sqlite.gz",
+   "bytes": 6863633,
+   "sha256": "bfbf2e78f870035f3795ed803bcb56fa699cc04ea23a71a16ee39cb26f89c510",
+   "count": 44732
+  },
+  "MO": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-MO.sqlite.gz",
+   "bytes": 5700871,
+   "sha256": "7d5426b95776db1a6214111324e83905dcd9497359acdea282b54947fb9dee78",
+   "count": 39839
+  },
+  "MS": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-MS.sqlite.gz",
+   "bytes": 2131595,
+   "sha256": "e4175b4f873c12a19c7736f26aefb75b1e7b690168d3dc6d0134afb7b3c0cd8f",
+   "count": 14920
+  },
+  "MT": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-MT.sqlite.gz",
+   "bytes": 5058282,
+   "sha256": "4acf8aae1f87f8668604e3ee2e32ccca58f51d2d1c3c3bf7250dffa8d557e9ec",
+   "count": 25971
+  },
+  "NC": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-NC.sqlite.gz",
+   "bytes": 8750174,
+   "sha256": "f289c7c96b5d47f882dfabe4116491214db12ff82e9a70681ce51226ff821603",
+   "count": 62142
+  },
+  "ND": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-ND.sqlite.gz",
+   "bytes": 1197763,
+   "sha256": "8bfb574838811128b7c4a0a83d11599d484ea43991817c74cf28b450c65fb199",
+   "count": 6364
+  },
+  "NE": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-NE.sqlite.gz",
+   "bytes": 2298025,
+   "sha256": "f75fded5f25e8b055500be0b990d016469ecec3397ecbb71a231af3de38b2ca5",
+   "count": 14759
+  },
+  "NH": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-NH.sqlite.gz",
+   "bytes": 2492114,
+   "sha256": "a68e4ab1b18118552d217f3a2553b9623c2f9224c0a3b99f398914d03ef71b9c",
+   "count": 16136
+  },
+  "NJ": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-NJ.sqlite.gz",
+   "bytes": 5121237,
+   "sha256": "1bfbc8d74a4e8af6f733fb7e94138bd1cb34a2ed724629b6592413171df13e60",
+   "count": 40685
+  },
+  "NM": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-NM.sqlite.gz",
+   "bytes": 3764881,
+   "sha256": "f9b667e688697139baa0864df9dba79a030021178d991e4e73d66476601aa514",
+   "count": 21609
+  },
+  "NV": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-NV.sqlite.gz",
+   "bytes": 3008153,
+   "sha256": "aead6bb6b8d804d76518fccd1f8f6398adb397c9e234bddf67c4642d8a031560",
+   "count": 20320
+  },
+  "NY": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-NY.sqlite.gz",
+   "bytes": 13785594,
+   "sha256": "ef6082ee8f6cf17afc1f2ab021e36d5f0ca6297468f4a068dee2fc48aa893b85",
+   "count": 104046
+  },
+  "OH": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-OH.sqlite.gz",
+   "bytes": 8345397,
+   "sha256": "5bd1cd8f71e11483fc608a2e7efaf889dfe9759d1c59b7d960baa15aad400ce1",
+   "count": 65362
+  },
+  "OK": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-OK.sqlite.gz",
+   "bytes": 3355694,
+   "sha256": "86a3dd2b8d78929f85f1f97f6318cb0848ffd13ed72f2b864827abd613ba7899",
+   "count": 23562
+  },
+  "OR": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-OR.sqlite.gz",
+   "bytes": 8523918,
+   "sha256": "449266cc66908be69bcbe1b7a7181591d7e6177fcdfbcf7e8799ff5902f96888",
+   "count": 49289
+  },
+  "PA": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-PA.sqlite.gz",
+   "bytes": 10382994,
+   "sha256": "06fda7d8d2631f1a93ee1cb3602d19189da5a58cbcf27b95cbcffefecd3c1d0d",
+   "count": 76982
+  },
+  "PR": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-PR.sqlite.gz",
+   "bytes": 869368,
+   "sha256": "3efbec9394c3d0c3ba02c56dace2e2642e25ab2e301a704aa46a4d467b884a8a",
+   "count": 7621
+  },
+  "RI": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-RI.sqlite.gz",
+   "bytes": 782115,
+   "sha256": "6a39ce856f9ef3fb57a4137a9507f74e9ae2b413b800d2ab73c4336cbb37b396",
+   "count": 5839
+  },
+  "SC": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-SC.sqlite.gz",
+   "bytes": 4083197,
+   "sha256": "9ec7d01d63a1a5d80a8819131bf74ca9441948e0f323205f3ca7c8fba3b65318",
+   "count": 31482
+  },
+  "SD": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-SD.sqlite.gz",
+   "bytes": 1698175,
+   "sha256": "266dc91d51489227cdbe03a0ca5b25264948e43794aeabd7418aac7a30b69b0c",
+   "count": 9610
+  },
+  "TN": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-TN.sqlite.gz",
+   "bytes": 5464880,
+   "sha256": "3a055bef37338e87dae55f589e6c9f6dfc0d4308d80c4708bba97a6166a71273",
+   "count": 38168
+  },
+  "TX": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-TX.sqlite.gz",
+   "bytes": 19942321,
+   "sha256": "d4f925a4423807f10f555985a6b9361e9bbe945b711eadf981e4de300c08e355",
+   "count": 140741
+  },
+  "UT": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-UT.sqlite.gz",
+   "bytes": 5931899,
+   "sha256": "0e04dcfb4785bf0fa5402368c634faa6cf3416c19c18d3daa2515eb84dafaa68",
+   "count": 34158
+  },
+  "VA": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-VA.sqlite.gz",
+   "bytes": 7343097,
+   "sha256": "a9b812886c5eaa11bebb57f2e468443d261125310ba84a9f2b45a7a868d25705",
+   "count": 51688
+  },
+  "VT": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-VT.sqlite.gz",
+   "bytes": 1631898,
+   "sha256": "e0dee944c9832024c600f9b9f76ae2b1436d6c1547586d99e82d07760cbc67dd",
+   "count": 9815
+  },
+  "WA": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-WA.sqlite.gz",
+   "bytes": 10363375,
+   "sha256": "9741e066d59bbcbc9f697959f5cb3b6d8101e4c122550674f824126e30873bfd",
+   "count": 68884
+  },
+  "WI": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-WI.sqlite.gz",
+   "bytes": 6138688,
+   "sha256": "bd2f484e40a4fe1567a3631e20a36faec53c3f8f1c1fe057273902a46bf79b62",
+   "count": 41076
+  },
+  "WV": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-WV.sqlite.gz",
+   "bytes": 2193231,
+   "sha256": "e3528b2bcb5b2bdd7fccf833cb14147bce8b7940bec4bcd2869ea699854bec8c",
+   "count": 14964
+  },
+  "WY": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-WY.sqlite.gz",
+   "bytes": 2816967,
+   "sha256": "6d58a75b11cc7d5cdbc169a1d4285766231453afce04f3571d4866d9c060bf23",
+   "count": 13386
+  },
+  "US": {
+   "url": "https://kevinpostal.github.io/vanlife-data/shards/places-US.sqlite.gz",
+   "bytes": 7310220,
+   "sha256": "7d1f839fd81b4fed2056c965f433c99d43bea7ccce1fdb9b06b890e0a4efd347",
+   "count": 35021
+  }
+ }
+}
